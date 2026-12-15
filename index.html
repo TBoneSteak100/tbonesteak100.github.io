@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Line above: tells the browser "this is a modern HTML page". Always the first line. -->
+<!-- Text between these arrow marks is a COMMENT. The browser ignores it; it's notes for you. -->
+
+<html lang="en">
+<!-- <html> wraps the WHOLE page. lang="en" says the page is in English. -->
+
+  <head>
+    <!-- The HEAD holds information ABOUT the page. Nothing in here shows on the page itself. -->
+
+    <meta charset="UTF-8">
+    <!-- Lets the page show any letter or symbol correctly (é, ñ, emoji...). -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes the page fit phone screens properly. -->
+
+    <title>Thobani | Profile</title>
+    <!-- The text shown on the browser TAB. -->
+
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+
+  <body>
+    <!-- The BODY holds everything you SEE on the page. -->
+
+    <!--<h1>Thobani Phungula (TBone)</h1>-->
+    <!-- h1 = the biggest, most important heading. Use one per page. -->
+
+    <!--<p>Aspiring web developer, learning one step at a time.</p>-->
+    <!-- p = a paragraph of normal text. -->
+
+    <header class="intro">
+  <!-- header = the top section of a page. It's a "box" that groups things together.
+       class="intro" gives this box a NAME so CSS can style it. -->
+
+  <!--<div class="avatar">TP</div>-->
+  <!-- div = a plain box with no special meaning. We'll turn it into a circle with your initials.
+       (Later we'll swap it for a real photo.) -->
+
+  <img class="avatar" src="photo.jpg" alt="Photo of Thobani">
+
+  <div>
+    <!-- A second box holding your name and tagline, so they stay together. -->
+    <h1>Thobani Phungula</h1>
+    <p>Aspiring web developer, learning one step at a time.</p>
+  </div>
+</header>
+
+    <h2>About me</h2>
+    <!-- h2 = a smaller heading, used for sections. -->
+
+    <p>
+      Hi! I'm Thobani. I'm learning how to build websites from scratch
+      using HTML and CSS. This is the very first page I've made.
+    </p>
+
+    <h2>My skills</h2>
+    <ul>
+      <!-- ul = "unordered list", a list with bullet points. -->
+      <li>HTML (just started!)</li>
+      <!-- li = one "list item" inside the list. -->
+      <li>Using VS Code</li>
+      <li>Curiosity and patience</li>
+      <li>Public Speaking</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>
+      Email me at
+      <a href="mailto:you@example.com">you@example.com</a>
+      <!-- a = a LINK. href is WHERE the link goes. "mailto:" opens an email app. -->
+    </p>
+
+  </body>
+</html>
+<!-- Every tag that opens, like <body>, must close with a slash, like </body>. -->

@@ -1,0 +1,80 @@
+/* HOW TO CONNECT THIS FILE: copy the line below into index.html,
+   inside <head>, just under the <title> line, then save:
+
+   <link rel="stylesheet" href="style.css">
+
+   It tells the page "use style.css for styling". */
+
+/* This is a CSS file. It controls how your HTML page LOOKS. */
+/* Text between slash-star and star-slash is a comment, like <!-- --> in HTML. */
+
+/* A CSS "rule" has 3 parts:
+     selector  -> WHICH elements to style (e.g. body, h1, p)
+     property  -> WHAT to change (e.g. color)
+     value     -> HOW to change it (e.g. navy)
+   Written like:  selector { property: value; }                       */
+
+body {
+  font-family: Arial, sans-serif;  /* the font for the whole page */
+  background-color: #f4f6fb;       /* light grey-blue page background (a "hex" colour code) */
+  color: #333333;                  /* dark grey text, softer than pure black */
+  max-width: 700px;                /* stop lines getting too wide on big screens */
+  margin: 40px auto;               /* 40px space top and bottom; "auto" centres the page */
+  padding: 0 20px;                 /* 20px space inside, on the left and right */
+  line-height: 1.6;                /* more space between lines, easier to read */
+}
+
+h1 {
+  color: rgb(16, 150, 164);                  /* navy blue for your name */
+  font-size: 40px;                 /* make it big */
+  margin-bottom: 0;                /* remove the gap under the name */
+}
+
+h2 {
+  color: #1a3d7c;
+  border-bottom: 2px solid #1a3d7c; /* a line under each section heading */
+  padding-bottom: 4px;              /* small gap between text and that line */
+  margin-top: 32px;                 /* space above each new section */
+}
+
+a {
+  color: #d9480f;                  /* orange links so they stand out */
+}
+
+/* LEVEL 2, PART 2: copy everything below and paste it at the BOTTOM of style.css. */
+
+/* A dot (.) in front of a name means "the element with this class".
+   So .intro styles the <header class="intro"> box. */
+
+.intro {
+  display: flex;          /* FLEXBOX: puts the boxes inside SIDE BY SIDE instead of stacked */
+  align-items: center;    /* lines them up vertically through the middle */
+  gap: 20px;              /* 20px of space between the boxes */
+}
+
+.avatar {
+  width: 150px;           /* box is 100px wide... */
+  height: 150px;          /* ...and 100px tall: a square */
+  border-radius: 50%;     /* round the corners all the way: the square becomes a circle */
+  background-color: #1a3d7c;  /* fill colour of the circle */
+  color: white;           /* colour of the initials */
+  font-size: 36px;        /* size of the initials */
+  font-weight: bold;      /* thick letters */
+  display: flex;          /* flexbox again, this time to... */
+  align-items: center;    /* ...centre the letters top-to-bottom... */
+  justify-content: center;/* ...and left-to-right inside the circle */
+  flex-shrink: 0;         /* don't let the circle get squashed on small screens */
+}
+
+/* LEVEL 2, PART 4: paste this at the BOTTOM of style.css */
+
+/* A photo is usually not square, so squeezing it into a 100x100 circle
+   would stretch your face. This line fixes that: */
+
+img.avatar {
+  object-fit: cover;    /* fill the circle and crop the extra edges, instead of stretching */
+}
+
+/* "img.avatar" means: only an img that ALSO has class="avatar".
+   (The blue background and TP letters in .avatar no longer show,
+   because the photo now covers the whole circle.) */
