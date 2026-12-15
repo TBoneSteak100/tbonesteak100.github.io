@@ -78,3 +78,30 @@ img.avatar {
 /* "img.avatar" means: only an img that ALSO has class="avatar".
    (The blue background and TP letters in .avatar no longer show,
    because the photo now covers the whole circle.) */
+
+
+   /* LEVEL 3: paste everything below at the VERY BOTTOM of style.css */
+
+/* A MEDIA QUERY is a set of CSS rules that only switch on in certain conditions.
+   This one means: "only when the screen is 600px wide or LESS" (i.e. phones).
+   On a laptop these rules are ignored. On a phone, they win over the rules above,
+   because CSS lower down in the file beats CSS higher up. */
+
+@media (max-width: 600px) {
+
+  /* Everything for phones goes INSIDE these outer curly brackets. */
+
+  body {
+    margin: 20px auto;          /* less empty space at the top on a small screen */
+  }
+
+  .intro {
+    flex-direction: column;     /* stack the photo ABOVE your name instead of beside it */
+    text-align: center;         /* centre your name and tagline under the photo */
+  }
+
+  h1 {
+    font-size: 30px;            /* slightly smaller name so it fits on one line */
+  }
+
+}   /* <- this bracket closes the media query. Don't forget it! */
