@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!-- LEVEL 4, PART 2: your second page.
+     Save this file as projects.html in your my-profile-site folder,
+     next to index.html. It's a full page, so no copy-pasting into other files. -->
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thobani | Projects</title>
+
+<meta name="description" content="Thobani Phungula: BCIS graduate from the University of the Free State, working across data, UX design and web development.">
+<!-- description = the short summary Google shows under your link in search results. -->
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- icon = the little picture on the browser tab (a "favicon"). Yours is a navy
+     and gold "TP" circle that matches your design system. Open favicon.svg in
+     VS Code: it's just code that draws a circle and two letters. -->
+
+<!-- OPEN GRAPH: what appears when someone shares your link on WhatsApp, LinkedIn etc.
+     Without these, apps guess, and often show a blank grey box. -->
+<meta property="og:title" content="Thobani Phungula">
+<meta property="og:description" content="BCIS graduate working across data, UX design and web development.">
+<meta property="og:image" content="https://tbonesteak100.github.io/photo.jpg">
+<!-- og:image must be a FULL web address, because the app reading it isn't on
+     your site. If your photo is a .png, change .jpg to .png here. -->
+<meta property="og:url" content="https://tbonesteak100.github.io">
+<meta property="og:type" content="website">
+
+
+    <!-- Different tab title, so visitors know which page they're on. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- The SAME style.css as your home page. One CSS file can style
+         every page of your site. Change it once, and all pages change. -->
+  </head>
+
+  <body>
+
+    <nav class="menu">
+      <!-- The same menu as index.html. Every page needs its own copy. -->
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <button id="theme-button">🌙 Dark mode</button>
+    </nav>
+
+    <h1>My projects</h1>
+    <p>Things I've built while learning web development.</p>
+<!--
+    <div class="project">
+  <h2>Student Assistant Training Needs Assessment System</h2>
+  <p><em>Honours project, UFS</em></p>
+  <p>
+    I surveyed student assistants and coordinators, analysed the results, and designed
+    a system that helps the university see where assistants need more training.
+    I wrote the technical manual, drew the system diagrams and built the prototype
+    in Axure RP 11.
+  </p>
+</div>
+
+<div class="project">
+  <h2>RooiTea data warehouse</h2>
+  <p><em>Coursework</em></p>
+  <p>
+    A full data warehouse pipeline for a fictional tea company, with ETL packages in
+    SSIS that load the dimension and fact tables.
+  </p>
+</div>
+
+<div class="project">
+  <h2>This website</h2>
+  <p>
+    My first website, built by hand with HTML, CSS and JavaScript. It works on phones,
+    has two pages and a dark mode that remembers your choice.
+  </p>
+  <a href="https://tbonesteak100.github.io">Visit it</a>
+</div>
+*/
+-->
+
+<!-- LEVEL 8, PART 1: projects.html
+     Delete ALL your current <div class="project"> ... </div> blocks.
+     Paste everything below in their place (above the <script> line).
+     There are more projects now, all taken from your own work. Edit any wording you like. -->
+
+<div class="filters">
+  <!-- One button per category. data-filter says which category the button shows. -->
+  <button class="filter-button active" data-filter="all">All</button>
+  <button class="filter-button" data-filter="data">Data</button>
+  <button class="filter-button" data-filter="design">Design and UX</button>
+  <button class="filter-button" data-filter="code">Code</button>
+  <button class="filter-button" data-filter="research">Research</button>
+</div>
+
+<!-- NEW IDEA: data- attributes.
+     You can invent your own attribute, as long as it starts with "data-".
+     The browser ignores it, but JavaScript can read it. Here, data-category lists
+     each project's categories, separated by spaces (a project can be in several). -->
+
+<div class="project" data-category="design data">
+  <h2>Student Assistant Training Needs Assessment System</h2>
+  <p><em>Honours project, UFS</em></p>
+  <p>
+    I surveyed student assistants and coordinators, analysed the results, and designed
+    a system that helps the university see where assistants need more training.
+    I wrote the technical manual, drew the system diagrams and built the prototype
+    in Axure RP 11.
+  </p>
+</div>
+
+<div class="project" data-category="data">
+  <h2>RooiTea data warehouse</h2>
+  <p><em>Coursework</em></p>
+  <p>
+    A full data warehouse pipeline for a fictional tea company, with ETL packages in
+    SSIS that load the dimension and fact tables.
+  </p>
+</div>
+
+<div class="project" data-category="design data">
+  <h2>Usability metrics analysis</h2>
+  <p><em>Coursework, HCI</em></p>
+  <p>
+    Measured how easy a system was to use with the System Usability Scale (SUS),
+    then scored and compared the results in Excel using z-scores.
+  </p>
+</div>
+
+<div class="project" data-category="code">
+  <h2>C# games</h2>
+  <p><em>Coursework</em></p>
+  <p>
+    A small game built with the MonoGame framework and a console game, both written
+    in C# using object-oriented programming.
+  </p>
+</div>
+
+<div class="project" data-category="research">
+  <h2>Phishing detection: environmental scan</h2>
+  <p><em>Research methods</em></p>
+  <p>
+    A survey of current approaches to detecting phishing attacks, alongside an
+    essay on research ethics.
+  </p>
+</div>
+
+<div class="project" data-category="code design">
+  <h2>This website</h2>
+  <p>
+    Built by hand with HTML, CSS and JavaScript: a design system, dark mode,
+    scroll animations and this project filter.
+  </p>
+  <a href="https://tbonesteak100.github.io">Visit it</a>
+</div>
+
+
+<footer class="site-footer">
+  <!-- footer = the bottom strip of a page -->
+  <p>&copy; 2026 Thobani Phungula. Designed and built by hand.</p>
+  <!-- &copy; is an "HTML entity": a code that shows a special character, here the © sign. -->
+</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

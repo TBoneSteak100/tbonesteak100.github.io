@@ -15,7 +15,29 @@
     <!-- Makes the page fit phone screens properly. -->
 
     <title>Thobani | Profile</title>
+
+    <meta name="description" content="Thobani Phungula: BCIS graduate from the University of the Free State, working across data, UX design and web development.">
+<!-- description = the short summary Google shows under your link in search results. -->
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- icon = the little picture on the browser tab (a "favicon"). Yours is a navy
+     and gold "TP" circle that matches your design system. Open favicon.svg in
+     VS Code: it's just code that draws a circle and two letters. -->
+
+<!-- OPEN GRAPH: what appears when someone shares your link on WhatsApp, LinkedIn etc.
+     Without these, apps guess, and often show a blank grey box. -->
+<meta property="og:title" content="Thobani Phungula">
+<meta property="og:description" content="BCIS graduate working across data, UX design and web development.">
+<meta property="og:image" content="https://tbonesteak100.github.io/photo.jpg">
+<!-- og:image must be a FULL web address, because the app reading it isn't on
+     your site. If your photo is a .png, change .jpg to .png here. -->
+<meta property="og:url" content="https://tbonesteak100.github.io">
+<meta property="og:type" content="website">
+
     <!-- The text shown on the browser TAB. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap">
 
     <link rel="stylesheet" href="style.css">
 
@@ -30,6 +52,15 @@
     <!--<p>Aspiring web developer, learning one step at a time.</p>-->
     <!-- p = a paragraph of normal text. -->
 
+    <nav class="menu">
+  <!-- nav = "navigation": the box that holds your site's menu links. -->
+  <a href="index.html">Home</a>
+  <!-- A link to ANOTHER PAGE of your own site: href is just the file name. -->
+  <a href="projects.html">Projects</a>
+  <!-- This page doesn't exist yet. You'll create it in Part 2. -->
+<button id="theme-button">🌙 Dark mode</button>
+</nav>
+
     <header class="intro">
   <!-- header = the top section of a page. It's a "box" that groups things together.
        class="intro" gives this box a NAME so CSS can style it. -->
@@ -38,40 +69,133 @@
   <!-- div = a plain box with no special meaning. We'll turn it into a circle with your initials.
        (Later we'll swap it for a real photo.) -->
 
-  <img class="avatar" src="photo.jpg" alt="Photo of Thobani">
+ <!--<img class="avatar" src="photo.jpg" alt="Photo of Thobani">-->
+ <img class="avatar" id="profile-photo" src="photo.jpg" alt="Photo of Thobani">
 
   <div>
     <!-- A second box holding your name and tagline, so they stay together. -->
     <h1>Thobani Phungula</h1>
-    <p>Aspiring web developer, learning one step at a time.</p>
+    <p>BCIS graduate from the University of the Free State. Data, design and a lot of marimba.</p>
+  <a class="cv-button" href="cv.pdf" download>Download my CV</a>
   </div>
 </header>
 
-    <h2>About me</h2>
-    <!-- h2 = a smaller heading, used for sections. -->
+<section>
+  <h2>About me</h2>
+  <p>
+    I'm Thobani, a BCIS graduate from the University of the Free State. I like working
+    where data, people and design meet: finding out what users actually need, shaping
+    it into something they can use, and making the numbers tell a clear story.
+  </p>
+  <p>
+    Outside of tech I run a marimba band, sing in two choirs and dance street, Latin
+    and ballroom. Right now I'm teaching myself web development, and this site is
+    the result.
+  </p>
+</section>
 
-    <p>
-      Hi! I'm Thobani. I'm learning how to build websites from scratch
-      using HTML and CSS. This is the very first page I've made.
-    </p>
+<section>
+  <h2>Education</h2>
+  <h3>BCIS Honours, University of the Free State</h3>
+  <p><em>Department of Computer Science and Informatics, 2026</em></p>
+  <p>
+    Honours project: a training needs assessment system for UFS student assistants,
+    built on real survey data from assistants and coordinators.
+  </p>
 
-    <h2>My skills</h2>
-    <ul>
-      <!-- ul = "unordered list", a list with bullet points. -->
-      <li>HTML (just started!)</li>
-      <!-- li = one "list item" inside the list. -->
-      <li>Using VS Code</li>
-      <li>Curiosity and patience</li>
-      <li>Public Speaking</li>
-    </ul>
+  <h3>Bachelor of Computer Information Systems (BCIS), University of the Free State</h3>
+  <p><em>Completed 2025</em></p>
+</section>
 
-    <h2>Contact</h2>
-    <p>
-      Email me at
-      <a href="mailto:you@example.com">you@example.com</a>
-      <!-- a = a LINK. href is WHERE the link goes. "mailto:" opens an email app. -->
-    </p>
+<section>
+  <h2>Experience</h2>
+  <h3>Student Assistant, UFS Computer Science</h3>
+  <p><em>September to November 2026</em></p>
 
+  <h3>Technical Assistant and Lab Demonstrator, UFS CSI</h3>
+  <p><em>March to August 2026</em></p>
+  <p>Supported students in practical lab sessions.</p>
+
+  
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li><strong>Data:</strong> data warehousing, ETL with SSIS, Excel analysis</li>
+    <li><strong>Design and UX:</strong> systems analysis, HCI, usability testing (SUS), Axure RP, Draw.io</li>
+    <li><strong>Programming:</strong> C# basics, HTML, CSS and JavaScript (learning)</li>
+    <li><strong>3D and games:</strong> Unity, Blender</li>
+    <li><strong>Languages:</strong> English and isiZulu</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Leadership and community</h2>
+  <h3>Founder and Coordinator, Kovsie Marimba Band</h3>
+  <p>
+    I started the band under UFS Arts and Culture and lead it day to day. In September
+    2026 we hosted our first event, <em>Where Rhythms Collide</em>, at the Albert Wessels
+    Auditorium, with guest school bands, soloists, a choir and a dance team. I handled
+    the planning, venue, invitations and sponsorship, and the night drew a full crowd
+    and sponsors from across the university.
+  </p>
+  <p>Also a member of the City of Roses Choir (CoROS) and Decorous Voce.</p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    Email me at
+    <a href="mailto:thobaniphungula100@gmail.com">thobaniphungula100@gmail.com</a>
+  </p>
+</section>
+
+<section>
+  <h2>Get in touch</h2>
+  <form class="contact-form" action="https://formspree.io/f/moewpkdy" method="POST">
+  <!-- form = a group of boxes visitors can type into.
+       action = WHERE to send what they typed (Formspree emails it to you).
+       method="POST" = send it privately in the background, not in the web address. -->
+
+  <label for="name">Your Name</label>
+  <input type="text" id="name" name="name" required>
+  <!-- label = the words above a box. for="name" links it to the box with id="name",
+       so clicking the label puts the cursor in the box.
+       input = a one-line typing box. type="text" = ordinary text.
+       name="name" = what Formspree calls this answer in your email.
+       required = the form won't send if this is empty. -->
+
+  <label for="email">Your Email</label>
+  <input type="email" id="email" name="email" required>
+  <!-- type="email" = the browser checks it looks like a real email address,
+       and phones show a keyboard with the @ sign. -->
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+  <!-- textarea = a BIG typing box for several lines. rows="5" = 5 lines tall. -->
+
+  <button type="submit" class="send-button">Send message</button>
+  <!-- type="submit" = clicking this sends the form. -->
+</form>
+
+</section>
+
+<footer class="site-footer">
+  <!-- footer = the bottom strip of a page -->
+  <p>&copy; 2026 Thobani Phungula. Designed and built by hand.</p>
+  <!-- &copy; is an "HTML entity": a code that shows a special character, here the © sign. -->
+</footer>
+
+<dialog id="photo-viewer">
+  <!-- dialog = a pop-up box built into HTML. It stays hidden until JavaScript opens it.
+       When open, the browser dims the page behind it, and the Esc key closes it. -->
+  <img src="photo.jpg" alt="Photo of Thobani, enlarged">
+  <!-- The same photo file again, shown big. -->
+  <p>Click anywhere or press Esc to close</p>
+</dialog>
+
+    <script src="script.js"></script>
   </body>
 </html>
 <!-- Every tag that opens, like <body>, must close with a slash, like </body>. -->
